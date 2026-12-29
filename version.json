@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "release_date": "2026-12-29",
-  "download_url": "YOUR_MEDIAFIRE_LINK_HERE",
+  "release_url": "YOUR_MEDIAFIRE_LINK_HERE",
   "changelog": "Initial release with Force Reset (MTP AT, Fastboot, ADB, MTK BROM), Online Portal, EcoCash & Mastercard checkout."
 }
