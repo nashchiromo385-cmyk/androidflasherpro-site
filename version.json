@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
   "release_date": "2026-12-29",
-  "release_url": "https://www.mediafire.com/file/wgsxp5a8k5ohtdl/AndroidFlasherPro_v1.0_FINAL.zip/file",
+  "release_url": "https://www.mediafire.com/file/fzfjzdf1ubqpmpq/AndroidFlasherPro_v1.0_RELEASE%25282%2529.zip/file",
   "changelog": "Initial release with Force Reset (MTP AT, Fastboot, ADB, MTK BROM), Online Portal, EcoCash & Mastercard checkout."
 }
